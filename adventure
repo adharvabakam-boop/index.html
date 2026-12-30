@@ -1,0 +1,57 @@
+<html>
+    <head>
+        <title>MY ADVENTURE PARK</title>
+        <link rel="stylesheet" href="bootstrap.css">
+        <style>
+            body {
+                background-color: linen;
+                font-family: Arial, sans-serif;
+                text-align: center;
+                padding: 30px;
+            }
+            h2{ color: green; margin-top: 25px; }
+            abbr { color: burlywood; font-weight: bold; cursor: help; }
+            blockquote {
+                border-left: 4px solid chocolate;
+                padding-left: 15px;
+                color: green;
+                font-style: italic;
+                text-align: left;
+                display: inline-block
+            }
+            hr { border-color: lightblue; }
+            mark { background-color: brown; }
+            </style>
+            <body>
+                <p class="display-1">ADVENTURE JOURNAL</p>
+                <p class="display-2">My Mountain Adventure Experience</p>
+                <p class="display-3">Fun Facts</p>
+                <p class="display-4">Full Guide <small>by Adharva</small></p>
+                <hr>
+                <h2>Do you know</h2>
+                <p><mark>About 8053 different people</mark> have reached the summit of Mount Everest as of december 2026,acconting for roughly 14751 total summits.</p>
+                <hr>
+                <h2>Climbing Style</h2>
+                <p>• A small, fast-moving team carries everything from base to summit in a single continuous push without pre-stocked camps or fixed lines. On Everest, it's far less common because of the extreme elevation, storms, and objective hazards.Knowing 
+<abbr title="Atmospheric Pressure">ATM</abbr>is most important.</p>
+                <hr>
+                
+                <h2>ADVENTURE TIMINGS</h2>
+                <pre>
+09:00 AM - Climbing Start
+12:00 NOON - Lunch Break
+04:00 PM - Rest Time
+08:00 PM - Climb down
+                </pre>
+                <hr>
+                <h2>Adventure Quote</h2>
+                <blockquote>
+                    <p>"Life is either a daring adventure, or nothing."</p>
+                    <p>- Helen Keller</p>
+                </blockquote>
+            </body>
+    </head>
+            </html>
+
+                
+         
